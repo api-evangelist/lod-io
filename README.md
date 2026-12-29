@@ -64,5 +64,134 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-LōD Duo is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://lod.io/
+LōD Duo provides live North American power grid data, enabling data centers and enterprises to accelerate energization, reduce energy costs, and support grid reliability. The platform offers reliable automations and integrations across nine major U.S. and Canadian markets, delivering real‑time insights and tools for energy management. Launching January 6 2027, LōD Duo aims to empower customers with actionable grid information and flexible compute resources, backed by partnerships with leading energy and technology providers.
+
+**Areas:** Company · Energy · Data · Grid · API
+
+## LōD Duo on APIs.io
+
+Everything profiled for LōD Duo is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/lod-io/](https://apis.io/providers/lod-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (9)
+
+- [LōD Duo Cards and layout API](https://apis.io/apis/lod-io/lod-io-cards-and-layout-api/) — The Cards and layout API from LōD Duo, for cards and layout.
+- [LōD Duo Dashboards API](https://apis.io/apis/lod-io/lod-io-dashboards-api/) — The Dashboards API from LōD Duo, for dashboards.
+- [LōD Duo Exports API](https://apis.io/apis/lod-io/lod-io-exports-api/) — The Exports API from LōD Duo, for exports.
+- [LōD Duo ISO data API](https://apis.io/apis/lod-io/lod-io-iso-data-api/) — The ISO data API from LōD Duo, for iso data.
+- [LōD Duo Locations API](https://apis.io/apis/lod-io/lod-io-locations-api/) — The Locations API from LōD Duo, for locations.
+- [LōD Duo Personal sidebar API](https://apis.io/apis/lod-io/lod-io-personal-sidebar-api/) — The Personal sidebar API from LōD Duo, for personal sidebar.
+- [LōD Duo Reference data API](https://apis.io/apis/lod-io/lod-io-reference-data-api/) — The Reference data API from LōD Duo, for reference data.
+- [LōD Duo Template marketplace API](https://apis.io/apis/lod-io/lod-io-template-marketplace-api/) — The Template marketplace API from LōD Duo, for template marketplace.
+- [LōD Duo Time Series API](https://apis.io/apis/lod-io/lod-io-time-series-api/) — The Time Series API from LōD Duo, for time series.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [LōD Duo Agentic Access](https://apis.io/agentic-access/lod-io/lod-io-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Lod Io Context](https://apis.io/jsonld/lod-io/lod-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [LōD Duo API Rules](https://apis.io/rules/lod-io/lod-io-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [LōD Duo Authentication](https://apis.io/security/lod-io/lod-io-authentication/)
+- [LōD Duo Domain Security](https://apis.io/security/lod-io/lod-io-domain-security/)
+- [LōD Duo Trust Center](https://apis.io/security/lod-io/lod-io-trust-center/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [LōD Duo Plans Pricing](https://apis.io/plans/lod-io/lod-io-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://lod.io/)
+- [Documentation](https://docs.duo.lod.io/)
+- [Getting started](https://lod.io/docs/uno-legacy/setup-team-org)
+- [API reference](https://docs.duo.lod.io/llms.txt)
+- [Pricing](https://lod.io/pricing)
+- [Support](https://lod.io/support/new)
+- [Blog](https://lod.io/blog)
+- [Security](https://lod.io/security)
+- [Compliance](https://lod.io/security)
+- [Terms of service](https://lod.io/terms-of-use)
+- [Privacy policy](https://lod.io/privacy)
+
+## API Evangelist rating
+
+**Kin Score 60.3** — strong · rubric 0.30.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 61.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 63.6 |
+| Access clarity | 61.3 |
+
+**Agent readiness 60.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | yes |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 24.6** — Energy & Utilities
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/lod-io/](https://apis.io/providers/lod-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for LōD Duo: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/lod-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
