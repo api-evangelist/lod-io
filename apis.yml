@@ -1,0 +1,30 @@
+aid: lod-io
+name: LōD Duo
+description: 'LōD Duo is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/lod-io/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-28'
+modified: '2026-12-28'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://lod.io/
+- type: Documentation
+  url: https://docs.duo.lod.io/
+x-submission-notes: OWNER SUBMISSION. Grid data for nine North American power markets. APIs.json https://lod.io/apis.yml;
+  REST https://api.duo.lod.io; OpenAPI https://docs.duo.lod.io/openapi/energy-data.json; MCP https://chat.duo.lod.io/mcp
+  (OAuth 2.1), docs https://docs.duo.lod.io/mcp/connect/; llms.txt https://lod.io/llms.txt. The site says
+  Duo launches January 6, 2027.
+x-submission-probe: 'probed 2026-12-28: site and docs 200; OpenAPI 3.0.0, 35 paths; MCP initialize 401'
